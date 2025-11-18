@@ -1,0 +1,92 @@
+[
+  {
+    "title": "汽车外观设计 - 未来电动概念车",
+    "content": "A futuristic electric vehicle concept with sleek aerodynamic body, featuring sharp LED headlights, smooth flowing lines, and sustainable materials. The car has a low profile, wide stance, and distinctive gull-wing doors. Color scheme: metallic silver with blue accents. Background: modern city skyline at sunset. Photorealistic, 8K resolution, professional automotive photography style.",
+    "category": "automotive-design",
+    "tags": ["car", "exterior", "futuristic", "ev", "concept-car", "3d-render"],
+    "description": "用于生成未来主义电动概念车的外观设计图像",
+    "source": "自创",
+    "rating": 5
+  },
+  {
+    "title": "汽车内饰设计 - 豪华科技感座舱",
+    "content": "Luxury car interior with high-tech features: floating holographic displays, premium leather seats with diamond stitching, ambient LED lighting system, minimalist dashboard with touch controls, panoramic sunroof. Colors: black leather with cognac accents. Style: ultra-modern luxury, attention to detail, cinematic lighting.",
+    "category": "automotive-design",
+    "tags": ["car", "interior", "luxury", "technology", "cockpit"],
+    "description": "豪华汽车内饰设计，强调科技感和奢华氛围",
+    "source": "自创",
+    "rating": 5
+  },
+  {
+    "title": "Python代码审查助手",
+    "content": "You are an expert Python code reviewer. Please review the following code for:\n1. Code quality and best practices\n2. Potential bugs or security issues\n3. Performance optimization opportunities\n4. PEP 8 compliance\n5. Documentation and readability\n\nProvide specific suggestions for improvement with code examples.\n\nCode to review:\n{code}",
+    "category": "code-assistant",
+    "tags": ["python", "code-review", "best-practices", "debugging"],
+    "description": "专业的Python代码审查助手，提供全面的代码质量分析",
+    "source": "自创",
+    "rating": 4
+  },
+  {
+    "title": "技术文档写作助手",
+    "content": "You are a technical documentation specialist. Help me write clear, comprehensive documentation for the following:\n\nTopic: {topic}\nAudience: {audience_level}\n\nPlease include:\n- Clear overview and purpose\n- Step-by-step instructions\n- Code examples (if applicable)\n- Common pitfalls and troubleshooting\n- Best practices\n\nUse markdown formatting and keep it concise but thorough.",
+    "category": "writing",
+    "tags": ["documentation", "technical-writing", "markdown", "tutorial"],
+    "description": "帮助编写清晰、全面的技术文档",
+    "source": "自创",
+    "rating": 4
+  },
+  {
+    "title": "3D渲染场景描述生成器",
+    "content": "Create a detailed 3D rendering scene description for: {subject}\n\nInclude:\n- Lighting setup (type, direction, color temperature)\n- Material properties (reflectivity, roughness, metallic)\n- Camera angle and composition\n- Environment and background\n- Post-processing effects\n- Render settings (resolution, samples, etc.)\n\nOutput format should be suitable for 3D artists using Blender/Cinema 4D.",
+    "category": "image-generation",
+    "tags": ["3d-render", "lighting", "materials", "composition"],
+    "description": "为3D艺术家生成详细的场景渲染描述",
+    "source": "Claude对话",
+    "rating": 4
+  },
+  {
+    "title": "学术论文摘要生成",
+    "content": "Based on the following research content, generate a concise academic abstract (150-250 words):\n\nResearch Topic: {topic}\nKey Findings: {findings}\nMethodology: {methodology}\n\nThe abstract should include:\n- Background and motivation\n- Research objectives\n- Methodology overview\n- Main results\n- Conclusions and implications\n\nUse formal academic tone suitable for journal submission.",
+    "category": "research",
+    "tags": ["academic", "abstract", "research", "writing"],
+    "description": "生成符合学术规范的论文摘要",
+    "source": "网络收集",
+    "rating": 3
+  },
+  {
+    "title": "API端点设计助手",
+    "content": "You are a REST API design expert. Help me design API endpoints for: {feature}\n\nConsider:\n- RESTful principles and best practices\n- Resource naming conventions\n- HTTP methods (GET, POST, PUT, DELETE, PATCH)\n- Request/response data structures (JSON)\n- Status codes and error handling\n- Authentication and authorization\n- API versioning\n- Rate limiting considerations\n\nProvide OpenAPI/Swagger specification format.",
+    "category": "code-assistant",
+    "tags": ["api", "rest", "backend", "design", "openapi"],
+    "description": "设计符合RESTful规范的API端点",
+    "source": "自创",
+    "rating": 5
+  },
+  {
+    "title": "产品描述优化器",
+    "content": "Rewrite the following product description to be more engaging and conversion-focused:\n\nProduct: {product_name}\nOriginal Description: {description}\nTarget Audience: {audience}\n\nOptimize for:\n- Clear value proposition\n- Emotional appeal\n- Key features and benefits\n- Call-to-action\n- SEO keywords: {keywords}\n\nKeep it concise (100-150 words) and persuasive.",
+    "category": "writing",
+    "tags": ["copywriting", "marketing", "e-commerce", "seo"],
+    "description": "优化产品描述以提高转化率",
+    "source": "网络收集",
+    "rating": 4
+  },
+  {
+    "title": "数据可视化建议生成器",
+    "content": "Based on the following dataset characteristics, suggest the most effective visualization types:\n\nData Type: {data_type}\nVariables: {variables}\nData Size: {size}\nKey Insights to Show: {insights}\nAudience: {audience}\n\nProvide:\n1. Top 3 recommended chart types with rationale\n2. Design considerations (colors, labels, scales)\n3. Interactive features to include\n4. Tools/libraries to use (D3.js, Plotly, etc.)\n5. Common pitfalls to avoid",
+    "category": "research",
+    "tags": ["data-visualization", "analytics", "charts", "design"],
+    "description": "为数据分析推荐最合适的可视化方案",
+    "source": "自创",
+    "rating": 4
+  },
+  {
+    "title": "跑车动态渲染场景",
+    "content": "High-performance sports car in motion, captured with motion blur effect. The car is drifting around a corner on a racing track, tire smoke visible, aggressive stance. Camera: low angle tracking shot. Lighting: golden hour with dramatic shadows. Background: blurred grandstands and track barriers. Style: action photography, high shutter speed for car, motion blur for background. Colors: vibrant and saturated. Details: visible brake disc glow, detailed wheel design.",
+    "category": "automotive-design",
+    "tags": ["car", "sports-car", "action", "motion", "racing", "photography"],
+    "description": "捕捉跑车高速运动的动态场景",
+    "source": "自创",
+    "rating": 5
+  }
+]
